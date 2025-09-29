@@ -1,0 +1,32 @@
+# Python\__pycache__/
+*.py[cod]
+*$py.class
+
+# Audio files
+*.wav
+*.mp3
+*.mp4
+extracted_audio.wav
+temp_audio.wav
+test_audio.wav
+
+# Output directories
+segments/
+speech_segments/
+
+# Environment variables
+.env
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
